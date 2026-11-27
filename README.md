@@ -1,6 +1,6 @@
 # Hi, I'm Alim
 
-Client engineer based in London. Currently building **[MergeMark](https://github.com/badma025/MergeMark)**.
+Client Engineer based in London. Currently building **[MergeMark](https://github.com/badma025/MergeMark)**.
 
 > stay humble, but know your worth
 
